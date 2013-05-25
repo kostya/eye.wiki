@@ -1,1 +1,1 @@
-Welcome to the eye wiki!
+* [[Deploy with capistrano]]
