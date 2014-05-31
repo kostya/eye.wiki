@@ -1,6 +1,9 @@
 ## [eye-http](https://github.com/kostya/eye-http)
 > Eye http plugin, to control eye thought http json api
 
+## [eye-rotate](https://github.com/kostya/eye-rotate)
+> Log rotate for the Eye gem
+
 ## [eye-control-gui](https://github.com/normelton/eye-control-gui)
 > Provides a GUI for remote monitoring and control for processes managed by Eye
 
