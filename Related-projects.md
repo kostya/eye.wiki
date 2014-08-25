@@ -1,6 +1,9 @@
 ## [eye-http](https://github.com/kostya/eye-http)
 > Eye http plugin, to control eye thought http json api
 
+## [eye-http Sensu plugin](https://github.com/sensu/sensu-community-plugins/blob/master/plugins/eye/check-eye-http-status.rb)
+> Monitor Eye applications with Sensu
+
 ## [eye-rotate](https://github.com/kostya/eye-rotate)
 > Log rotate for the Eye gem
 
