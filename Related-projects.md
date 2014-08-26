@@ -1,9 +1,6 @@
 ## [eye-http](https://github.com/kostya/eye-http)
 > Eye http plugin, to control eye thought http json api
 
-## [eye-http Sensu plugin](https://github.com/sensu/sensu-community-plugins/blob/master/plugins/eye/check-eye-http-status.rb)
-> Monitor Eye applications with Sensu
-
 ## [eye-rotate](https://github.com/kostya/eye-rotate)
 > Log rotate for the Eye gem
 
@@ -18,3 +15,9 @@
 
 ## [eye-patch](https://github.com/tablexi/eye-patch)
 >  wrapper for the eye  process monitoring gem, with support for parsing yaml configuration files and capistrano deploys.
+
+## [eye-http Sensu plugin](https://github.com/sensu/sensu-community-plugins/blob/master/plugins/eye/check-eye-http-status.rb)
+> Monitor Eye applications with Sensu
+
+## [capistrano-eye](https://github.com/alexsergeyev/capistrano-eye)
+> Capistrano tasks to manage and monitor processes by eye
