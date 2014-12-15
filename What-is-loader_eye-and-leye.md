@@ -11,7 +11,7 @@ leye stop all
 
 and you would work only with this local eye for that project.
 
-`leye` honors the following environment variables"
+`leye` honors the following environment variables:
 * EYE_HOME
   * Where to put `.eye/` equivalent, `/var/run/eye` if root
   * location of `.eyeconfig`, base eye config settings
