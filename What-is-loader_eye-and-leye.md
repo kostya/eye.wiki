@@ -10,3 +10,16 @@ leye stop all
 ```
 
 and you would work only with this local eye for that project.
+
+`leye` honors the following environment variables"
+* EYE_HOME
+  * Where to put `.eye/` equivalent, `/var/run/eye` if root
+  * location of `.eyeconfig`, base eye config settings
+* EYE_SOCK
+* EYE_PID
+* EYE_V 
+  * iteration of eye instance to differentiate between multiple leye's on the same node
+* EYEFILE
+  * The eye config file for this instance.
+
+`leye` expects there to be an eyeconfig at `/etc/eye.conf` if you are executing as `root` or `[ EYE_HOME || HOME ]/.eyeconfig` if any other user.  eyeconfig is required.
