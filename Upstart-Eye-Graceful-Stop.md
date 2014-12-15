@@ -32,6 +32,5 @@ end script
 # this section is to ensure services won't stay up while upstart kills (when issued a stop) the actual eye process
 
 pre-stop script
-  /usr/local/bin/eye stop all   # Stop all eye services
-  /bin/sleep 15s # wait 15sec before issue SIGTERM to eye
+  /usr/local/bin/eye quit --stop_all # Stop all eye services, and quit eye
 end script
