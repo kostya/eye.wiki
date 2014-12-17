@@ -22,4 +22,4 @@ and you would work only with this local eye for that project.
 * EYEFILE
   * The eye config file for this instance.
 
-`leye` expects there to be an eyeconfig at `/etc/eye.conf` if you are executing as `root` or `[ EYE_HOME || HOME ]/.eyeconfig` if any other user.  eyeconfig is required.
+`leye` expects there to be an eyeconfig at `/etc/eye.conf` if you are executing as `root` or `[ EYE_HOME || HOME ]/.eyeconfig` if any other user.  eyeconfig is required.  What is the difference between EYEFILE and eyeconfig?
