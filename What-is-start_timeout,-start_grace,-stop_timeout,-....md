@@ -4,7 +4,7 @@ _grace is a sleep after command execution.
 
 #### for `daemonize true`:
 
-`start_timeout` not used, use `start_grace` to emulate some delay before process will be considered fully up, to start in state :starting (some web server for example):
+`start_timeout` not used, use `start_grace` to emulate some delay before process will be considered fully up, to stay in state :starting (some web server for example):
 
 ```ruby
   pid_file "/tmp/1.pid"
