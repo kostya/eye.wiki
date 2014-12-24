@@ -1,4 +1,1 @@
-* [[Related projects]]
-* [[Deploy with capistrano]]
-* [[Manage with upstart]]
-* [[Run ruby apps that use a separate bundle than eye itself]]
+Anyone can fill wiki, with knowledge about Eye, to others. (I am too lazy to write docs for all).
