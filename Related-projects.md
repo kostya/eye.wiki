@@ -21,3 +21,6 @@
 
 ## [capistrano-eye](https://github.com/alexsergeyev/capistrano-eye)
 > Capistrano tasks to manage and monitor processes by eye
+
+## [eye-hipchat](https://github.com/tmeinlschmidt/eye-hipchat)
+> eye process reporting to hipchat
