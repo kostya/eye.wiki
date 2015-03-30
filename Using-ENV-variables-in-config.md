@@ -1,5 +1,5 @@
 ### Using ENV variables in config
-Some people love to use ENV to pass some changed variables to the eye config. But this is not good approach.
+Some people love to use ENV to pass dynamic variables to the eye config, but this is not a good approach.
 
 For example:
 ```ruby
@@ -12,7 +12,7 @@ Eye.app :some do
   end
 end
 ```
-If you call first time, when eye not started: `WORKERS=10 eye load config.eye`, and than call again `WORKERS=15 eye load config.eye`. Workers count not changes. Because eye server started with local ENV variables with first `eye load`, and `load command` just evaluate config on the server, with server ENV variables (where WORKERS=10).
+When you call eye for the first time.  Let's say you start eye with: `WORKERS=10 eye load config.eye`, and than call it again with: `WORKERS=15 eye load config.eye`. The workers count will not change because the eye server started with local ENV variables during the first `eye load`.  Any subsequent `load command` just reevaluates the config on the server and does not reload the ENV variables.
 
 How to solve this:
 
@@ -31,14 +31,14 @@ end
 ```
 
 ### To manage env variables for spawned process in one place:
-1) write all env variables by hand in eye config (as in crontab also)
+1) Write all env variables by hand in the eye config.
 ```ruby
 Eye.app :some do
    env 'A' => 'B', 'C' => 'D'
 end
 ```
 
-2) Use dotenv file:
+2) Use a dotenv file:
 ```ruby
 Eye.app :some do
   working_dir "/project1/"
@@ -46,7 +46,7 @@ Eye.app :some do
 end
 ```
 
-it would load env variables from file /project1/.env (every load)
+This will load env variables from file /project1/.env (on every load)
 
 /project1/.env
 ```
@@ -55,12 +55,12 @@ B=2
 C=SOMETHING
 ```
 
-to load this dotenv file in bash
+to load the dotenv file in bash
 ```
 export $(cat /project1/.env | xargs)
 ```
 
-3) you can place env variables in some other places, like .yml and load by hands
+3) you can place env variables in some other place, like a .yml file and load it by hand
 ```ruby
 Eye.app :some do
   YAML.load_file("some_file").each do |k, v|
