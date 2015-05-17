@@ -5,7 +5,7 @@ eye load config/applicationX.eye
 eye restart applicationX
 ```
 
-Here option `stop_on_delete` becomes very handful. This option means when process deleted from config, or by command :delete, it would be stopped by eye automatically. 
+Here option `stop_on_delete` becomes very convenient. This option means when process deleted from config, or by command :delete, it would be stopped by eye automatically. 
 
 For example we have config:
 ```ruby
@@ -47,4 +47,4 @@ thins
     thin-5565 ..................... up  (03:44, 0%, 28Mb, <41514>)
 ```
 
-And thins (5555, 5556, 5557) would automatically stopped by eye, with `load` command, because load command also call :delete, on deleted from config processes.
+And thins (5555, 5556, 5557) would automatically stopped by eye (because of `stop_on_delete = true`), with `load` command, because `load` command also call :delete, on deleted from config processes.
