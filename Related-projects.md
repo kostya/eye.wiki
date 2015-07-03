@@ -16,6 +16,9 @@
 ## [chef-eye](https://github.com/MurgaNikolay/chef-eye)
 > Chef cookbook for manage eye services and applications
 
+## [capistrano-chef-eye](https://github.com/MurgaNikolay/capistrano-chef-eye)
+> [Chef-eye](https://github.com/MurgaNikolay/chef-eye) cookbook companion for Capistrano.
+
 ## [eye-patch](https://github.com/tablexi/eye-patch)
 >  wrapper for the eye  process monitoring gem, with support for parsing yaml configuration files and capistrano deploys.
 
