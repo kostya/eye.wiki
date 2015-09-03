@@ -33,3 +33,6 @@
 
 ## [eye-bugsnag](https://github.com/duhast/eye-bugsnag)
 > A notifier plugin for eye to send info about process crashes to BugSnag
+
+## [eye-slack](https://github.com/tmeinlschmidt/eye-slack)
+> eye process reporting to slack
