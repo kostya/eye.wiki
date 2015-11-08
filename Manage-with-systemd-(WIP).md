@@ -14,13 +14,17 @@ Files:
 
 and
 
-    # /etc/eye/apps-available/my_app.eye
+    # /etc/eye/apps-available/my_app.rb
     # a normal eye file, but don't set things in the global scope,
     # everything inside the `Eye.application 'myapp'` block
 
     Eye.application 'myapp' do
       cwd = "some/dir"
       env "RAILS_ENV" => rails_env
+      process "thin" do
+        # Note: use binstubs to ensure the right ruby version etc is used"
+        start_command "bin/thin start ..." 
+      end
     end
     
 
