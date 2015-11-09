@@ -39,7 +39,7 @@ and
 
     [Service]
     Type=forking
-    Env=EYE_HOME=/tmp
+    Environment=HOME=/tmp
     ExecStart=/usr/local/bin/eye load /etc/eye/config.rb
 
     
