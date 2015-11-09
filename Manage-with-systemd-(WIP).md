@@ -31,7 +31,7 @@ and
 
 and
 
-    # /lietcb/systemd/system/eye.service
+    # /etc/systemd/system/eye.service
     # vi:syntax=dosini
 
     [Unit]
