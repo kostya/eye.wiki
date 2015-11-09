@@ -43,5 +43,24 @@ and
     ExecStart=/usr/local/bin/eye load /etc/eye/config.rb
 
     
+You can also use a service unit like below to start the service on boot, but not supervise it after the initial start-up, which is useful for allowing non-privileged users to manage the service through eye, but still ensure service start-up.
+
+```ini
+[Unit]
+Description=My App
+
+[Install]
+WantedBy=multi-user.target
+
+[Service]
+WorkingDirectory=/srv/my-app/current
+User=deploy
+Group=deploy
+EnvironmentFile=/srv/my-app/.rbenv-vars
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/rbenv/shims/bundle exec eye load /srv/my-app/current/config/my-app.eye
+```
+
 Then hopefully with `systemctl start eye.service` everything will work...
     
