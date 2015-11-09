@@ -43,7 +43,7 @@ and
     ExecStart=/usr/local/bin/eye load /etc/eye/config.rb
 
     
-You can also use a service unit like below to start the service on boot, but not supervise it after the initial start-up, which is useful for allowing non-privileged users to manage the service through eye, but still ensure service start-up.
+You can also use a service unit like below to start the service on boot, but not supervise it after the initial start-up, which is useful for allowing non-privileged users to manage the service through eye, but still ensure service start-up on boot.
 
 ```ini
 [Unit]
