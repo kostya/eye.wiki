@@ -31,7 +31,7 @@ and
 
 and
 
-    # /lib/systemd/system/eye.service
+    # /lietcb/systemd/system/eye.service
     # vi:syntax=dosini
 
     [Unit]
@@ -39,7 +39,7 @@ and
 
     [Service]
     Type=forking
-    PIDFile=/var/run/eye.pid
+    Env=EYE_HOME=/tmp
     ExecStart=/usr/local/bin/eye load /etc/eye/config.rb
 
     
