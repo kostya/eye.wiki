@@ -22,7 +22,7 @@
 ## [eye-patch](https://github.com/tablexi/eye-patch)
 >  wrapper for the eye  process monitoring gem, with support for parsing yaml configuration files and capistrano deploys.
 
-## [eye-http Sensu plugin](https://github.com/sensu/sensu-community-plugins/blob/master/plugins/eye/check-eye-http-status.rb)
+## [eye-http Sensu plugin](https://github.com/sensu-plugins/sensu-plugins-eye/blob/master/bin/check-eye-http-status.rb)
 > Monitor Eye applications with Sensu
 
 ## [capistrano-eye](https://github.com/alexsergeyev/capistrano-eye)
