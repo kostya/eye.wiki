@@ -1,6 +1,6 @@
 `loader_eye` is just internal server runner (without daemonization), not for common usage, can be used for test eye server, `loader_eye -c CONF -l stdout`
 
-`leye` is local version of eye, which looking for Eyefile. This is usefull when you want to run multiple eye instances for different projects. You should place into your project Eyefile (/project/Eyefile) (which should contain config, or for example it can contain line: `Eye.load('config/eye.rb')`). Then: 
+`leye` is local version of eye, which looks for Eyefile. This is usefull when you want to run multiple eye instances for different projects. You should place Eyefile into your project (e. g. /project/Eyefile). Eyefile should contain config, or load external config: `Eye.load('config/eye.rb')`). Then: 
 ```
 cd /project/
 leye load
