@@ -80,5 +80,11 @@ RemainAfterExit=yes
 ExecStart=/usr/local/rbenv/shims/bundle exec eye load /srv/my-app/current/config/my-app.eye
 ```
 
+
+In order to make sure that the services are running on start up 
+
+`sudo systemctl enable eye.service`
+Created symlink from /etc/systemd/system/multi-user.target.wants/eye.service to /etc/systemd/system/eye.service.
+
 Then hopefully with `systemctl start eye.service` everything will work...
     
