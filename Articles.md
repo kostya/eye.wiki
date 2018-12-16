@@ -1,4 +1,6 @@
+### this website is not available now?
 http://keighl.com/post/use-eye-not-bluepill/
+
 
 http://www.reddit.com/r/ruby/comments/1vipz7/a_great_alternative_to_god_and_bluepill_eye/
 
